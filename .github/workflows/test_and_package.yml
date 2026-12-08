@@ -16,7 +16,7 @@ jobs:
 
   run-tests:
     name: Test and package on ${{ matrix.python-version }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     container:
       image: docker.io/archlinux/archlinux:base-devel@sha256:c5474462a258e6887683fe34a00c27b5eb3af612a66280879a62802e7c56e075
     strategy:
